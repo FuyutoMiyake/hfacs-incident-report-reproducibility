@@ -31,12 +31,12 @@ class SupplementSnapshots(unittest.TestCase):
         for filename in ("expected_tables_S1-S3.json", "expected_tables_S4-S6.json",
                          "expected_tables_S7-S11.json"):
             expected.extend(json.loads((ROOT / "data" / filename).read_text()))
-        actual = tables(ROOT / "supplements/supplementary_results.md")
+        actual = tables(ROOT / "archive/20261008/supplements/supplementary_results.md")
         self.assertEqual(len(actual), 11)
         self.assertEqual(actual, [table["rows"] for table in expected])
 
     def test_grras_complete_and_pending(self):
-        checklist = tables(ROOT / "supplements/grras_checklist.md")
+        checklist = tables(ROOT / "archive/20261008/supplements/grras_checklist.md")
         self.assertEqual(len(checklist), 1)
         rows = checklist[0][1:]
         self.assertEqual([row[0] for row in rows], [str(i) for i in range(1, 16)])
@@ -44,7 +44,7 @@ class SupplementSnapshots(unittest.TestCase):
                          {"Reported": 5, "Partial": 7, "Pending": 3})
 
     def test_classification_definition_table(self):
-        definitions = tables(ROOT / "supplements/supplementary_methods.md")
+        definitions = tables(ROOT / "archive/20261008/supplements/supplementary_methods.md")
         self.assertEqual(len(definitions), 1)
         self.assertEqual(len(definitions[0]), 23)
 
@@ -55,7 +55,7 @@ class SupplementSnapshots(unittest.TestCase):
                              record["sha256"], record["path"])
 
     def test_no_private_document_links_or_export_controls(self):
-        for path in (ROOT / "supplements").glob("*.md"):
+        for path in (ROOT / "archive/20261008/supplements").glob("*.md"):
             text = path.read_text()
             for forbidden in ("docs.google.com/", "drive.google.com/", "/Users/",
                               "Document ID:", "Revision ID:", "[P000", "⟦EMPTY PARAGRAPH⟧"):

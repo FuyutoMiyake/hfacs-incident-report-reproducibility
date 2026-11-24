@@ -11,7 +11,7 @@ of those decisions. [日本語の案内](README_ja.md)
 
 | Purpose | Resource |
 | --- | --- |
-| Read the latest packaged supplements and GRRAS checklist | [18 November reading copies](manuscript-supplements/20261118/README.md) |
+| Read the latest packaged supplements and GRRAS checklist | [Current supplement index](supplements/README.md) |
 | Recompute the manuscript statistics | [Reproduction guide](docs/reproduction.md) |
 | Locate inputs and code for a result | [Analysis map](docs/analysis_map.md) |
 | Understand included and withheld information | [Data availability](docs/data_availability.md) and [publication scope](docs/publication_scope.md) |
@@ -41,9 +41,9 @@ FTA means fault tree analysis; RS means reference standard.
 - **Current calculations:** [7 November revision](revisions/20261107/README.md),
   fixed in commit [a1e27b59](https://github.com/FuyutoMiyake/hfacs-incident-report-reproducibility/tree/a1e27b59adcd02741c4efd026f48bf2c0be42d9a).
   Calculation inputs, statistical code and expected outputs have not changed in this documentation update.
-- **Current reading copies:** [18 November supplement index](manuscript-supplements/20261118/README.md).
+- **Current reading copies:** [Current supplement index](supplements/README.md).
   These are dated exports of the latest local clean supplements, not live Google Docs.
-- **Historical materials:** `data/`, `analysis_npj/` and `supplements/` retain
+- **Historical materials:** `data/`, `analysis_npj/` and `archive/20261008/supplements/` retain
   October snapshots. Do not combine their older results with the current revision.
 
 The current independent RSv2 extraction population contains **248 factors**
@@ -52,13 +52,13 @@ baseline** is a separate, intentionally retained population.
 
 ```text
 revisions/20261107/          Current calculation inputs, code adapters and expected results
-manuscript-supplements/     Dated current manuscript reading copies
+supplements/               Current manuscript reading copies and GRRAS checklist
 docs/                      Methods, schemas, provenance and limitations
 scripts/                   Offline reproduction and integrity checks
 prompts/                   Templates and saved classification settings
 provenance/                File hashes and verification records
 analysis_npj/, data/        Retained historical code and data
-supplements/               Retained October manuscript snapshots
+archive/20261008/          Retained historical manuscript snapshots
 tests/                     Focused integrity, provenance and metric tests
 ```
 

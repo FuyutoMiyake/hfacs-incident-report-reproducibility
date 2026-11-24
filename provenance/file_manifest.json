@@ -1,5 +1,5 @@
 {
-  "prepared": "2026-11-18",
+  "prepared": "2026-11-24",
   "private": false,
   "files": [
     {
@@ -14,13 +14,13 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 4791,
-      "sha256": "06667c58d7c3a94352992ee1f60e7ba8e24b8fc34a5fa5e95c5050a5949b403a"
+      "size_bytes": 4778,
+      "sha256": "2045d6d9081dfb61d35f19d281bcd194ad05628c271bf9558833100274b7fb85"
     },
     {
       "path": "README_ja.md",
-      "size_bytes": 3235,
-      "sha256": "d6f48f422168b2b8b9cf890c3370b943e3640d79cd2af81de1855ebf64663afc"
+      "size_bytes": 3207,
+      "sha256": "d7a03412d3a532fe888bd1c938b1fb8dc9385ffd3dc122d54d30e30d3c648498"
     },
     {
       "path": "analysis_npj/analysis_runs/consultation_data_audit_20261002/analysis.json",
@@ -163,6 +163,26 @@
       "sha256": "e0e8621f9b36021b723ad8cfb87838983d56dff9c009b942d205e7d346451f76"
     },
     {
+      "path": "archive/20261008/supplements/README.md",
+      "size_bytes": 4481,
+      "sha256": "cc2fdf6df9b5ef0a8908054cda51a742cf15de5e8584afd9c36a15236156d4c7"
+    },
+    {
+      "path": "archive/20261008/supplements/grras_checklist.md",
+      "size_bytes": 5782,
+      "sha256": "f4e098141cebde31a29e48ac965f3b3382cf86c8a9bf18d8f8474cd2cfdb7a83"
+    },
+    {
+      "path": "archive/20261008/supplements/supplementary_methods.md",
+      "size_bytes": 15853,
+      "sha256": "7fcaabea608b80d2592d0e72722f98bc2e83bacd832e3e831dba5d0c210e8481"
+    },
+    {
+      "path": "archive/20261008/supplements/supplementary_results.md",
+      "size_bytes": 20074,
+      "sha256": "e8066b7351dfb325d3b961e6807150a46073c8bc6ccc63708ce49410f4a14a33"
+    },
+    {
       "path": "data/case_id_mapping.json",
       "size_bytes": 135672,
       "sha256": "a0bbd73292f665d1cf20caf81f3dca8a69080a148444aefd3b00c0e116df174d"
@@ -249,8 +269,8 @@
     },
     {
       "path": "docs/analysis_map.md",
-      "size_bytes": 4262,
-      "sha256": "1b0ab0d04b6c7a03c9fca9055ca09a9b44fc705d2fe8babca7c175da63db9328"
+      "size_bytes": 4242,
+      "sha256": "95473e376226090ce7b0147aa1cd8bdaebccea3ad1ecf61f6938edf2fa79250b"
     },
     {
       "path": "docs/data_availability.md",
@@ -274,8 +294,8 @@
     },
     {
       "path": "docs/publication_scope.md",
-      "size_bytes": 2742,
-      "sha256": "d10d5407f1e545fd5029abf49764136517368ef13de7a7023b2d96325e3384de"
+      "size_bytes": 2722,
+      "sha256": "a2dc870b90da43592a953a074c3018b15508d1af4ff5776bf15357b600306923"
     },
     {
       "path": "docs/repository_examples.md",
@@ -284,13 +304,13 @@
     },
     {
       "path": "docs/reproduction.md",
-      "size_bytes": 4805,
-      "sha256": "7a93c566fe76dc52fdf61af5a7e5a15ce97b6f6ea973fc711e33ffae3954de45"
+      "size_bytes": 4798,
+      "sha256": "01b52ce1880e74c05499103a5d5f2073b2c219f948d1a73b4f8a10d7539cab95"
     },
     {
       "path": "docs/rsv1_sensitivity_agreement_ac1.md",
-      "size_bytes": 2334,
-      "sha256": "2129305baaab219543991e5f5e72a0ee97d3c9fdd26660c506e6470ff0255d4f"
+      "size_bytes": 2314,
+      "sha256": "7f460a2eb5bc05d7ac17a7b5ddeba24cc476e9a57a5c521a383f3de7f527a19c"
     },
     {
       "path": "docs/rsv2_factor_inputs.md",
@@ -303,29 +323,9 @@
       "sha256": "470dd05f7e39feabc2e3ee55ed13ebeead0cd6ab2edbfaa370b6d995bf1feded"
     },
     {
-      "path": "manuscript-supplements/20261118/GRRAS_Checklist.md",
-      "size_bytes": 5421,
-      "sha256": "be817c773410a82ddb1d8d64fb1cc09210741077b7497c61a1f49566ed86d2bf"
-    },
-    {
       "path": "manuscript-supplements/20261118/README.md",
-      "size_bytes": 1648,
-      "sha256": "87aa6687c59f17701a4151971e713c4eb9dfb94ac7a349b121b3089834f902d0"
-    },
-    {
-      "path": "manuscript-supplements/20261118/Supplementary_Methods.md",
-      "size_bytes": 28656,
-      "sha256": "565d526356573cbcdca22b0a18faa6bb83decdacca419da0acf7f086c4b661d6"
-    },
-    {
-      "path": "manuscript-supplements/20261118/Supplementary_Results.md",
-      "size_bytes": 24381,
-      "sha256": "d8a6549501398aa59bf32bb8fb42e08bef33fdb339a6a700b3aad250547f8ee6"
-    },
-    {
-      "path": "manuscript-supplements/20261118/manifest.json",
-      "size_bytes": 1493,
-      "sha256": "3945a8bfde55f59b16f507760dc7806bd19a5b37e1069b28a15c126f377d04c5"
+      "size_bytes": 501,
+      "sha256": "7fb2025f6f8e02c08f6bd8dad061f149d6907054cbe05ce41659d46b550b83e6"
     },
     {
       "path": "prompts/final_configuration.json",
@@ -374,8 +374,8 @@
     },
     {
       "path": "provenance/supplement_manifest.json",
-      "size_bytes": 1340,
-      "sha256": "e2209dac1be5a5bb09775da752aeae2a5c30f225e5022537c6814331d4a27c48"
+      "size_bytes": 1391,
+      "sha256": "3aff064abda927995cc17ae18b13c4d3aa483c25b0def2d60d333c2afbe0e060"
     },
     {
       "path": "requirements-figures.txt",
@@ -669,28 +669,33 @@
     },
     {
       "path": "supplements/README.md",
-      "size_bytes": 4460,
-      "sha256": "ee31a0eeb4333417af38c5166411f7f076e084569377ea9263cfe4e06df66ec6"
+      "size_bytes": 1815,
+      "sha256": "673e3023f0b2f4a696daf6c70fe4aac718ab6678ed127de82a007e2d59cdd502"
     },
     {
       "path": "supplements/grras_checklist.md",
-      "size_bytes": 5782,
-      "sha256": "f4e098141cebde31a29e48ac965f3b3382cf86c8a9bf18d8f8474cd2cfdb7a83"
+      "size_bytes": 5437,
+      "sha256": "892f872af7f04c8df5ef72979470315e0ce97f58416f1db916f84be2e6c8cc4b"
+    },
+    {
+      "path": "supplements/manifest.json",
+      "size_bytes": 1855,
+      "sha256": "80f31254b328c7c470e1ea439a7c1a1d1908d7e7c4bc290c40db144191b52ff3"
     },
     {
       "path": "supplements/supplementary_methods.md",
-      "size_bytes": 15853,
-      "sha256": "7fcaabea608b80d2592d0e72722f98bc2e83bacd832e3e831dba5d0c210e8481"
+      "size_bytes": 28653,
+      "sha256": "7a77b9df20ddbc65dba794c627dbf8d42c4229ab4627680f4d7a929e824726b6"
     },
     {
       "path": "supplements/supplementary_results.md",
-      "size_bytes": 20074,
-      "sha256": "e8066b7351dfb325d3b961e6807150a46073c8bc6ccc63708ce49410f4a14a33"
+      "size_bytes": 24382,
+      "sha256": "c8db70edca58ef356866bf9fefeb0d4dab4214e26428b36bb4e55f9fc8bec23d"
     },
     {
       "path": "tests/test_current_reading_copies.py",
-      "size_bytes": 1461,
-      "sha256": "fba69c311ac4752baf36f1f833c415874a0597ef527da905649adf9e90ca8cea"
+      "size_bytes": 2519,
+      "sha256": "18980bbcc61155213936b6a3ae791037578fc07e607f576dbb6335305a9f64cb"
     },
     {
       "path": "tests/test_provenance_documentation.py",
@@ -709,8 +714,8 @@
     },
     {
       "path": "tests/test_supplement_snapshots.py",
-      "size_bytes": 2682,
-      "sha256": "fe69197737046136b333356c1102ca41e576ade9b979d1a5160039ec52547f18"
+      "size_bytes": 2750,
+      "sha256": "82c0051de2dc510c49f8e2019aa6e03ec8b8cdc29cd2b923cd35799cdb10ca0e"
     }
   ],
   "scope": "Curated numeric/code package, not clinical raw data or original Git history",

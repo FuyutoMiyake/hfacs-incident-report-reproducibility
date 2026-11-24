@@ -45,7 +45,7 @@ to 248 (0.320 to 0.315). Relation counts and elapsed-time summaries also use the
 independent responses.
 
 The latest packaged manuscript reading copies are listed in the
-[18 November supplement index](../manuscript-supplements/20261118/README.md).
+[Current supplement index](../supplements/README.md).
 `revisions/20261107/supplements/` retains the calculation-era snapshots.
 The runner verifies statistical outputs, not Word formatting or later editorial changes.
 Expected files are comparison targets, never substitutes for calculation.
@@ -65,7 +65,7 @@ any additional redistribution remains a separate decision.
 
 ## Historical October Version
 
-`data/`, `analysis_npj/` and `supplements/` retain historical snapshots. To reproduce
+`data/`, `analysis_npj/` and `archive/20261008/supplements/` retain historical snapshots. To reproduce
 the earlier computational version explicitly:
 
 ```sh

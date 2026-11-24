@@ -8,7 +8,7 @@
 
 | 目的 | 資料 |
 | --- | --- |
-| 最新の収録サプリ・GRRAS対応表を読む | [11月18日版の一覧](manuscript-supplements/20261118/README.md) |
+| 最新の収録サプリ・GRRAS対応表を読む | [現行サプリ一覧](supplements/README.md) |
 | 本文の統計を再計算する | [再現手順](docs/reproduction.md) |
 | 結果に対応するコードを探す | [解析マップ](docs/analysis_map.md) |
 | 収録データ・非収録情報を確認する | [データの説明](docs/data_availability.md)・[公開範囲](docs/publication_scope.md) |
@@ -18,9 +18,9 @@
 
 - **現行計算：** [11月7日改訂版](revisions/20261107/README.md)。論文の固定計算版は
   `a1e27b59adcd02741c4efd026f48bf2c0be42d9a` です。解析入力・統計コード・期待値は今回変更していません。
-- **最新の読み物：** [11月18日サプリ一覧](manuscript-supplements/20261118/README.md)。
+- **最新の読み物：** [現行サプリ一覧](supplements/README.md)。
   ローカルのクリーン版Wordから出力した日付付きの控えで、Google Docsとは自動同期しません。
-- **旧版：** `data/`・`analysis_npj/`・`supplements/` 内の10月資料は履歴です。
+- **旧版：** `data/`・`analysis_npj/`・`archive/20261008/supplements/` 内の10月資料は履歴です。
   当時の数値・非公開時の記録を、現行の計算や公開状況と混同しないでください。
 
 現行のRSv2独立抽出評価は248要因で、主要micro-F1は0.420、全要因micro-F1は0.315です。

@@ -1,0 +1,40 @@
+{
+  "export_date": "2026-11-24",
+  "source": "Latest local clean Word supplements; no live cloud synchronisation",
+  "content_changes": "Updated repository navigation and public-access status only; all statistical tables preserved",
+  "files": [
+    {
+      "original": "Supplementary Methods_Clean_20261118_References.docx",
+      "original_sha256": "c6bc3b407d63374c5eea9010a8207853cdf5b76374e94f997dfea872ad2b7d5b",
+      "output": "Supplementary_Methods.docx",
+      "output_sha256": "ff5dc6965c30b2bf2ea21440f8ec1047134e1ec4fff49881e3b96c32c294160b",
+      "export": "supplementary_methods.md",
+      "export_sha256": "7a77b9df20ddbc65dba794c627dbf8d42c4229ab4627680f4d7a929e824726b6",
+      "tables": 2,
+      "nonempty_text_units_verified": 168,
+      "comments_and_revisions": 0
+    },
+    {
+      "original": "Supplementary Results_Clean_20261117.docx",
+      "original_sha256": "adb728672868b18f0b25d8a8d350a12611b576d258168fe46b379554b504b16f",
+      "output": "Supplementary_Results.docx",
+      "output_sha256": "2a468cd773f909629e3e32a357825edb59f568b7f49174c1b84454755cc37c2c",
+      "export": "supplementary_results.md",
+      "export_sha256": "c8db70edca58ef356866bf9fefeb0d4dab4214e26428b36bb4e55f9fc8bec23d",
+      "tables": 11,
+      "nonempty_text_units_verified": 488,
+      "comments_and_revisions": 0
+    },
+    {
+      "original": "GRRAS_Checklist_Clean_20261117.docx",
+      "original_sha256": "0b5a6057aa758e6b50f66b1726b5905a0d942d16cc39a8b1bc7346880f4035a6",
+      "output": "GRRAS_Checklist.docx",
+      "output_sha256": "d907b112b3d91a021efaf885a81fd777377f4751da907423d767d4eb5eb1b5b1",
+      "export": "grras_checklist.md",
+      "export_sha256": "892f872af7f04c8df5ef72979470315e0ce97f58416f1db916f84be2e6c8cc4b",
+      "tables": 1,
+      "nonempty_text_units_verified": 53,
+      "comments_and_revisions": 0
+    }
+  ]
+}

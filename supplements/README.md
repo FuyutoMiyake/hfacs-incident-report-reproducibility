@@ -1,66 +1,28 @@
-# Current Supplements
+# Current Manuscript Supplements
 
-Use the [18 November reading-copy index](../manuscript-supplements/20261118/README.md)
-for the latest packaged Methods, Results and GRRAS checklist. The
-[7 November snapshots](../revisions/20261107/supplements/) belong to the calculation revision.
-Everything below describes the historical October capture, including its then-private
-status and outdated checklist counts. It is not the current manuscript or access status.
+**Checked against the 24 November 2026 manuscript.** These reading copies are
+exported from the current local clean Word supplements. They are not automatically
+synchronised with Google Docs. All statistical tables are unchanged; repository
+navigation and the checklist's public-access statement have been updated.
 
-# Manuscript Supplements
+| Supplement | Contents |
+| --- | --- |
+| [Supplementary Methods](supplementary_methods.md) | Coding definitions, reviewer preparation, sampling, analysis and references; 2 tables |
+| [Supplementary Results](supplementary_results.md) | Tables S1-S11 and supporting results; 11 tables |
+| [GRRAS checklist](grras_checklist.md) | All 15 reporting items, locations and remaining reporting limitations |
 
-**Status:** draft snapshots for coauthor review, captured 8 October 2026. This
-repository remains private. These files are included in the proposed public
-package, subject to the final disclosure, licensing and release review.
+The [export manifest](manifest.json) records source hashes and checks. Journal
+submission copies must also be supplied in the format required by the journal.
+The checklist is a reporting correspondence, not certification of study validity.
 
-HFACS = Human Factors Analysis and Classification System; RS = reference standard;
-GRRAS = Guidelines for Reporting Reliability and Agreement Studies.
+## Current Statistics and Historical Records
 
-| File | Content | Review status |
-| --- | --- | --- |
-| [Supplementary Methods](supplementary_methods.md) | Data source, annotation procedures, coding rules, analysis populations and sensitivity methods; classification definitions in Table SM1 | Working manuscript supplement |
-| [Supplementary Results](supplementary_results.md) | Tables S1-S11 and additional results on evidence traceability, relations, difficulty and recorded time | All 11 tables and 433 cells agree with the preserved expected tables |
-| [GRRAS 15-item checklist](grras_checklist.md) | Reporting requirements, manuscript locations and outstanding reporting information | 5 reported, 7 partial, 3 pending; not a claim of complete compliance |
+The [7 November calculation revision](../revisions/20261107/README.md) remains
+unchanged at commit `a1e27b59adcd02741c4efd026f48bf2c0be42d9a`.
+Its supplement snapshots document the calculation revision, not later editorial changes.
+See the [reproduction guide](../docs/reproduction.md) for the computational workflow.
 
-These are readable Markdown copies of the active text in the latest collaborative
-documents at capture. The originals were read only and were not edited. They remain
-the collaborative manuscript sources; subsequent edits do not automatically update
-this repository. Manuscript section references and availability statements in these
-snapshots reflect the draft at capture and must be checked before submission.
-
-**Latest-source check, 8 October 2026:** fresh reads of all three collaborative
-documents produced the same active Markdown text. All 11 results tables and 433
-cells were verified again; the GRRAS status remains 5 reported, 7 partial and 3
-pending. Supplement-source hashes were refreshed without changing the numerical
-inputs, tables or collaborative documents. Internal author-review questions and
-unconfirmed reviewer-selection drafts are not included.
-
-**Provenance update after capture:** the decision-file creation model has since been
-identified as `gpt-6.1-sol`; the standalone matching prompt and earlier AB/CD candidate
-creation remain unresolved. See [the recovered provenance](../docs/semantic_matching_provenance.md).
-The earlier Methods/checklist wording about an unidentified model is retained as part
-of the dated collaborative-document snapshot, not the latest provenance conclusion.
-Updated [source acquisition and access conditions](../docs/data_availability.md) do
-not alter the source Docs, supplement tables or repository permissions.
-
-The export omits struck review text/tables, private collaboration links and a separate
-internal author-confirmation section. References and the checklist's pending items
-are retained. No clinical narratives, extracted factor prose, quotations, reviewer
-identities or coauthor comment threads are added. Relative links connect the copies.
-The [supplement manifest](../provenance/supplement_manifest.json) records hashes and
-checks; native document IDs and review records are retained only in the research
-workspace.
-
-Journal submission copies can be prepared from the final reviewed supplements in
-the journal's required format. Hosting these readable copies does not remove the
-need to provide any supplement requested by the journal.
-
-For numerical recomputation use the [reproduction guide](../docs/reproduction.md).
-The numeric/category data in this repository are public-release candidates accepted
-for author review, not a public release or a claim of independent source verification.
-
-## 日本語一覧
-
-論文サプリ（方法・結果表S1〜S11）とGRRAS対応表15項目を、GitHubで読める
-Markdown版として収録しています。Google Docsは変更しておらず、自動同期も
-しません。数値・分類データも公開候補です。現在はPrivateのまま、内容と公開
-範囲を確認する段階です。GRRASの未確認・未記載項目はそのまま残しています。
+October documents are separated under [historical snapshots](../archive/20261008/supplements/README.md).
+Redundant 18 November reading copies have been removed from the current tree;
+the [immutable 18 November version](https://github.com/FuyutoMiyake/hfacs-incident-report-reproducibility/tree/8dcf1f964748d005ef46af44c99cf94db3207b3b/manuscript-supplements/20261118)
+remains available in Git history. Use the three current supplements above for submission.

@@ -9,7 +9,7 @@ code/data licence. Dated October records retain the status that applied at creat
 | Scope | Material |
 | --- | --- |
 | Public computational package | Statistical code, environment, tests, instructions, prompt templates/settings, pseudonymised numeric/category inputs, redacted factor annotations and saved matching decisions, quotation offsets/hashes, 210 study-to-JCQHC links, aggregate results and provenance |
-| Public reading copies | Dated Supplementary Methods, Supplementary Results and GRRAS checklist; see the [current index](../manuscript-supplements/20261118/README.md) |
+| Public reading copies | Dated Supplementary Methods, Supplementary Results and GRRAS checklist; see the [current index](../supplements/README.md) |
 | Not included | Source narratives/metadata exports, factor prose and quotations, complete individual annotation exports, original model responses and clinical few-shot examples |
 | Not distributed through this package | Reviewer identities/contacts and identity mappings, internal comments/activity logs, credentials, third-party paper PDFs and original working-repository history |
 
