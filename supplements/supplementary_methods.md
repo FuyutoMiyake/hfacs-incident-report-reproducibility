@@ -1,6 +1,6 @@
 # Supplementary Methods
 
-Toward systems-level analysis of medical incident reports: A clinician-annotated evaluation of large language models using HFACS
+Identifying systems-level contributing factors in medical incident reports: a cross-sectional agreement study of clinicians and large language models
 
 This supplement provides the coding definitions, reviewer preparation, sampling and analysis procedures supporting the main manuscript. Sections S1-S3 support main Methods 2.1-2.3; S4-S5 detail RSv1 analyses, S6 details FTA analyses, S7 and S7a detail RSv2 analyses, and S8 details reassessment. Supplementary Results contains Tables S1-S11 and additional estimates.
 

@@ -1,6 +1,6 @@
 # Supplementary Results
 
-Toward systems-level analysis of medical incident reports: A clinician-annotated evaluation of large language models using HFACS
+Identifying systems-level contributing factors in medical incident reports: a cross-sectional agreement study of clinicians and large language models
 
 Abbreviations: AI, artificial intelligence; CI, confidence interval; FTA, fault tree analysis; HFACS, Human Factors Analysis and Classification System; L1-L4, HFACS layers; RS, reference standard; AC1, Gwet's agreement coefficient; CoP, patient condition.
 
@@ -184,3 +184,9 @@ Median saved independent-evaluation time was 4.84 minutes (interquartile range [
 ## Computational provenance
 
 The review revision recalculated RSv1 pooled human, final AI and FTA confidence intervals with 10,000 reviewer-pair-stratified record resamples; selected preserved response versions for independent RSv2 analyses; and added the specified RSv2 agreement intervals. No annotations, model predictions or semantic correspondences were regenerated. Original and revised outputs, executable scripts, seeds and input hashes are retained in revisions/20261107 in the reproducibility repository.
+
+## Supplementary Figure S1
+
+![FTA versus direct classification](figures/figure-s1.png)
+
+FTA versus direct HFACS category prediction under matched input conditions. Points show paired differences (fault tree analysis [FTA] minus direct classification) and 95% record-bootstrap confidence intervals in 87 analysable RSv1 cohort records from records 11–50 within each reviewer pair (labelled Main in the figure). Both methods used Kimi K2.5 with the event description and background as inputs; improvement measures were excluded. The reference targets comprised the RSv1-derived report-level set (Section 2.4). Precision and recall are record-level means; micro-F1 pools category counts. Intervals used 10,000 record-cluster bootstrap resamples stratified by reviewer pair. This exploratory comparison followed assessment of the criteria for corpus-wide analysis and does not measure clinical benefit. L3, unsafe supervision; L4, organisational influences.

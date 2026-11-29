@@ -1,14 +1,15 @@
 # Current Manuscript Supplements
 
-**Checked against the 24 November 2026 manuscript.** These reading copies are
-exported from the current local clean Word supplements. They are not automatically
-synchronised with Google Docs. All statistical tables are unchanged; repository
-navigation and the checklist's public-access statement have been updated.
+**Aligned with the 29 November 2026 BMJ manuscript.** These reading copies
+correspond to the clean Word supplements. All statistical tables are unchanged.
+For the FTA versus direct-classification comparison, see [the sensitivity analyses
+in Table S6](supplementary_results.md#table-s6-sensitivity-and-alternative-target-analyses-of-fta-versus-direct-classification)
+and [Supplementary Figure S1](supplementary_results.md#supplementary-figure-s1).
 
 | Supplement | Contents |
 | --- | --- |
 | [Supplementary Methods](supplementary_methods.md) | Coding definitions, reviewer preparation, sampling, analysis and references; 2 tables |
-| [Supplementary Results](supplementary_results.md) | Tables S1-S11 and supporting results; 11 tables |
+| [Supplementary Results](supplementary_results.md) | Tables S1-S11, supporting results and Supplementary Figure S1 |
 | [GRRAS checklist](grras_checklist.md) | All 15 reporting items, locations and remaining reporting limitations |
 
 The [export manifest](manifest.json) records source hashes and checks. Journal

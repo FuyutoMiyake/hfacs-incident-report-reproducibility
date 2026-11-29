@@ -1,6 +1,6 @@
 # GRRAS reporting checklist
 
-Toward systems-level analysis of medical incident reports: A clinician-annotated evaluation of large language models using HFACS
+Identifying systems-level contributing factors in medical incident reports: a cross-sectional agreement study of clinicians and large language models
 
 This correspondence maps the GRRAS reporting items to the current manuscript and supplementary materials. Item descriptions are paraphrased from Kottner et al. [1]. Coverage of reporting items does not establish methodological validity; information not specified in the manuscript is identified below.
 
