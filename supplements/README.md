@@ -1,7 +1,8 @@
 # Current Manuscript Supplements
 
-**Aligned with the 29 November 2026 BMJ manuscript.** These reading copies
-correspond to the clean Word supplements. All statistical tables are unchanged.
+**Aligned with the 30 November 2026 BMJ manuscript.** The two reading copies
+correspond to the Methods and Results parts of the combined supplementary appendix.
+Table SM1 describes model settings; Table SM2 lists classification codes. Numerical results are unchanged.
 For the FTA versus direct-classification comparison, see [the sensitivity analyses
 in Table S6](supplementary_results.md#table-s6-sensitivity-and-alternative-target-analyses-of-fta-versus-direct-classification)
 and [Supplementary Figure S1](supplementary_results.md#supplementary-figure-s1).

@@ -1,39 +1,30 @@
 {
-  "export_date": "2026-11-29",
-  "source": "BMJ clean submission copies",
-  "content_changes": "Updated manuscript title across supplements and added Supplementary Figure S1. Numerical tables unchanged.",
+  "export_date": "2026-11-30",
+  "source": "BMJ submission Word files; separate reading copies of the Methods and Results parts of the combined supplement.",
+  "content_changes": "Reordered methods-table numbering; clarified reviewer, model and missing-setting terminology; condensed software and reproducibility information. Statistical table values unchanged.",
   "files": [
     {
-      "original": "Supplementary_Methods.docx",
-      "original_sha256": "ff5dc6965c30b2bf2ea21440f8ec1047134e1ec4fff49881e3b96c32c294160b",
-      "output": "Supplementary_Methods.docx",
-      "output_sha256": "6109f33641a4511a38a665dd4769fcdfe5f1c6f89639e3ea1149f529893dfcda",
       "export": "supplementary_methods.md",
-      "export_sha256": "a1e1bb7a8a61d0c7773208b9bed2ca4426d75766f602ff2a1bf3ad22a27a6f23",
+      "export_sha256": "3abfd3f5c0c12e6fb0b77a2311a9c5c345c84a75bdf99a962e762f5343331d91",
+      "output": "Supplementary_Appendix.docx",
+      "output_sha256": "06457c86daad349f7ef5526ad8da705650904781020cf6e697b756a1e64c7c4b",
       "tables": 2,
-      "nonempty_text_units_verified": 168,
       "comments_and_revisions": 0
     },
     {
-      "original": "Supplementary_Results_BMJ_Figure_S1_tracked_20261128.docx",
-      "original_sha256": "5d7501a7bd8ce0adc4104c5a25e747faec8582e6c5c8189d65ff24e1d5a41e2e",
-      "output": "Supplementary_Results.docx",
-      "output_sha256": "d410a8fdb2fb50ca4bb980e1429b79a7f5d316c00a86e17ad657bb937a898286",
       "export": "supplementary_results.md",
-      "export_sha256": "6f12d416de47357f44aeabf55cf6594bddc62778dc52553f58d2e50868a1d239",
+      "export_sha256": "ed747759f3dc3e9f315c6c03cc3dfb634778fa97288470a3edcb51e79027cab5",
+      "output": "Supplementary_Appendix.docx",
+      "output_sha256": "06457c86daad349f7ef5526ad8da705650904781020cf6e697b756a1e64c7c4b",
       "tables": 11,
-      "nonempty_text_units_verified": 489,
       "comments_and_revisions": 0
     },
     {
-      "original": "GRRAS_Checklist.docx",
-      "original_sha256": "d907b112b3d91a021efaf885a81fd777377f4751da907423d767d4eb5eb1b5b1",
-      "output": "GRRAS_Checklist.docx",
-      "output_sha256": "b8f7ef7a31950ea0a43c561fc24ad7757631f6152f5538c91c7e2b206b7b72df",
       "export": "grras_checklist.md",
-      "export_sha256": "a6f55832546ce22e5da6b9baf0812d0703265c8230541267d317f547685ff901",
+      "export_sha256": "8e9b50a4ba34def55143c63a4f78b236b8d0f89e8925038ab0d400570e4af8f7",
+      "output": "GRRAS_Reporting_Checklist.docx",
+      "output_sha256": "db5a6fd75ed478ccd3cd939fdfd0b6e2b0aed231c5774676341e0db932d26bfd",
       "tables": 1,
-      "nonempty_text_units_verified": 53,
       "comments_and_revisions": 0
     }
   ],
